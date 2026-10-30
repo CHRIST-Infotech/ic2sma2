@@ -181,6 +181,11 @@
     padding: 1.25rem 1rem;
     background-color: #fff;
     height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -206,6 +211,26 @@
     font-weight: 700;
     color: #dc3545;
     white-space: nowrap;
+}
+
+.date-card-old {
+    font-size: 0.9rem;
+    color: #888;
+    text-decoration: line-through;
+}
+
+.date-card-note {
+    font-size: 0.75rem;
+    font-style: italic;
+    color: #555;
+    margin-top: 0.35rem;
+}
+
+.deadline-extension-note {
+    font-size: 0.85rem;
+    font-style: italic;
+    color: #555;
+    margin-top: 0.5rem;
 }
 
 @media (max-width: 576px) {
